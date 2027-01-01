@@ -123,3 +123,5 @@ button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
 /* shown when the page is opened without the key from the invitation link */
 .lockmsg{position:fixed;inset:0;z-index:99;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;padding:2rem;background:#f8f2e2}
 .lockmsg p:first-child{font:400 2.6rem/1.4 var(--script);color:var(--gold)}.lockmsg p{max-width:22rem}
+/* the invitation card stays hidden until the ring box is open */
+body:not(.opened) .card{opacity:0!important}
