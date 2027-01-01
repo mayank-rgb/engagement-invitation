@@ -1,0 +1,21 @@
+/* Marathi page only: Devanagari fonts, and no letter-spacing (it breaks the joined headline) */
+:root{--script:"Arya","Tiro Devanagari Marathi",serif;--serif:"Tiro Devanagari Marathi","Nirmala UI","Kohinoor Devanagari",serif}
+body{font-size:1.05rem;line-height:1.7}
+.caps,.skip,.open span,.next,.pill,.tag span,.caps.hall{letter-spacing:0}
+.lead,.rel,.textbtn{font-style:normal}
+.script{line-height:1.5;overflow-wrap:normal}
+.caps{font-size:1rem}.next,.skip{font-size:.95rem}.open span,.pill{font-size:1rem}
+.headline{font-size:2.05rem;line-height:1.35}
+h2.script{font-size:2.3rem}.big{font-size:2.5rem}
+.amp{font-size:1.25rem}
+.names .script{font-size:3.1rem;line-height:1.5}.names .amp{font-size:1.25rem}
+.par{line-height:1.65}.caps.hall{font-size:1.35rem}
+.datetext{font-size:1.2rem;line-height:1.45}.datetext .caps{font-size:.95rem}.datetext b{font-family:var(--serif);font-size:3.1rem;line-height:1.3}.datetext .time{font-size:1.1rem;font-weight:400}
+.when{font-size:1.25rem}.tag span{font-size:.85rem}.tag b{font-size:1.6rem;line-height:1.4}
+.today{font-size:1.6rem}
+.thanks .big{font-size:2.1rem}.thanks .big .amp{font-size:1.25rem}
+@media(max-width:375px){.datetext{font-size:1rem}.datetext b{font-size:2.5rem}.datetext .caps{font-size:.8rem}.datetext .time{font-size:.95rem}}
+/* thank-you page: vines start level with the sign-off line, arch sits closer to the names */
+.sign{position:relative;margin-top:1.3rem}
+.sign .vine{top:0;bottom:auto}.sign .vine.l{left:-68px}.sign .vine.r{right:-68px}
+.swing{margin-top:-.5rem}

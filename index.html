@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f8f2e2">
+<title>You're invited</title>
+<meta name="description" content="Please open the link from your invitation to see the details.">
+<meta property="og:title" content="You're invited to our engagement">
+<meta property="og:description" content="Please open the link from your invitation to see the details.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&display=swap">
+<link rel="stylesheet" href="css/style.css?v=9">
+</head>
+<body class="locked">
+<div id="defs" aria-hidden="true"></div>
+<main class="page">
+
+  <section class="hero" id="hero" aria-label="Invitation">
+    <div class="garden" id="garden" aria-hidden="true"></div>
+    <div class="cream" aria-hidden="true"></div>
+    <p class="headline">It begins<br>with a ring</p>
+    <button class="skip" id="skip" type="button">Skip</button>
+    <div class="fore" data-art="fore" aria-hidden="true"></div>
+    <div class="rig" id="rig">
+      <svg class="mech" id="mech" viewBox="0 0 400 720" aria-hidden="true"></svg>
+      <div class="lid" id="lid" aria-hidden="true">
+        <svg class="lidside" viewBox="-200 -200 400 440"><path id="lidSide" fill="url(#ivorySide)"/><path id="lidLine" fill="none" stroke="#b48a3a" stroke-width="2.5"/><path id="lidPearls" fill="none" stroke="#f7e9bd" stroke-width="3" stroke-linecap="round" stroke-dasharray="0 6"/></svg>
+        <div class="face" id="face"></div>
+      </div>
+      <div class="ring" id="ring" aria-hidden="true"></div>
+      <div class="dust" id="dust" aria-hidden="true"></div>
+      <div class="bouquet" id="bouquet" aria-hidden="true"></div>
+      <h1 class="names">
+        <span class="script" data-first="first"></span>
+        <i class="amp">&amp;</i>
+        <span class="script" data-first="second"></span>
+      </h1>
+      <button class="open" id="open" type="button"><span>Tap to open</span></button>
+    </div>
+    <a class="next cue" href="#invite" aria-label="Scroll to the invitation">Scroll</a>
+  </section>
+
+  <section class="card reveal" id="invite" aria-label="You are invited">
+    <div class="orn top" data-art="crest" aria-hidden="true"></div>
+    <p class="caps">We joyfully invite you</p>
+    <p class="lead">Together with our beloved families, we request the honour of your gracious presence as two hearts promise forever at the engagement ceremony of</p>
+    <hr>
+    <p class="script big" data-first="first"></p>
+    <p class="rel" data-relation="first"></p>
+    <p class="par" data-parents="first"></p>
+    <p class="amp">&amp;</p>
+    <p class="script big" data-first="second"></p>
+    <p class="rel" data-relation="second"></p>
+    <p class="par" data-parents="second"></p>
+    <div class="orn bottom" data-art="sprig" aria-hidden="true"></div>
+  </section>
+
+  <a class="next" href="#day" aria-label="Scroll to the date">Scroll</a>
+
+  <section class="date reveal" id="day" aria-labelledby="h-date">
+    <h2 class="script" id="h-date">Reveal the day</h2>
+    <div class="scratch" id="scratch">
+      <div class="dateframe" data-art="dateFrame" aria-hidden="true"></div>
+      <p class="datetext" id="dateText" aria-hidden="true"><span class="caps">Save the date</span><b data-d="day"></b><span data-d="month"></span><span class="caps" data-d="weekday"></span><span class="time" data-d="time"></span></p>
+      <canvas id="foil" aria-hidden="true"></canvas>
+      <div class="finger" aria-hidden="true">✦</div>
+    </div>
+    <p class="caps hint" id="hint">Scratch the gold</p>
+    <button class="textbtn" id="revealBtn" type="button">or tap here to reveal</button>
+    <a class="next" href="#venue" aria-label="Scroll to the venue">Scroll</a>
+  </section>
+
+  <section class="ceremony" id="venue" aria-labelledby="h-cer">
+    <div class="garland" data-art="garland" aria-hidden="true"></div>
+    <div class="reveal">
+      <h2 class="script" id="h-cer">Join us at</h2>
+      <p class="caps hall" data-t="venue.name"></p>
+      <p class="rel" data-t="venue.address"></p>
+      <a class="pill" id="map" target="_blank" rel="noopener noreferrer">Get directions</a>
+      <hr>
+      <p class="when" data-d="full"></p>
+      <p class="rel" data-d="time"></p>
+    </div>
+    <div class="count reveal" id="count" role="timer" aria-label="Time left until the ceremony">
+      <div class="hang" data-art="hanger" aria-hidden="true"></div>
+      <div class="tags">
+        <div class="tag"><b id="cd">–</b><span>Days</span></div>
+        <div class="tag"><b id="ch">–</b><span>Hours</span></div>
+        <div class="tag"><b id="cm">–</b><span>Minutes</span></div>
+        <div class="tag"><b id="cs">–</b><span>Seconds</span></div>
+      </div>
+    </div>
+    <p class="script today" id="today" hidden></p>
+    <a class="next" href="#thanks" aria-label="Scroll to the thank you note">Scroll</a>
+  </section>
+
+  <footer class="thanks" id="thanks">
+    <div class="reveal">
+      <h2 class="script">Thank You</h2>
+      <p class="lead">Your presence, blessings and love will make our celebration truly special.</p>
+      <p class="caps">With love and gratitude</p>
+      <div class="sign">
+      <div class="vine l" data-art="vine" aria-hidden="true"></div><div class="vine r" data-art="vine" aria-hidden="true"></div>
+      <p class="script big"><span data-last="first"></span><span class="amp">&amp;</span><span data-last="second"></span></p>
+      <p class="caps">Families</p>
+      </div>
+    </div>
+    <div class="swing" data-art="swing" aria-hidden="true"></div>
+  </footer>
+</main>
+<div class="lockmsg" id="locked" hidden><p>You're invited</p><p>Please open the complete link from your invitation message.</p></div>
+<button class="music" id="music" type="button" aria-pressed="false" aria-label="Play music" hidden></button>
+<noscript><p style="position:fixed;inset:0;z-index:99;background:#f8f2e2;padding:3rem 2rem;text-align:center">Please turn on JavaScript to see this invitation.</p></noscript>
+<script src="js/art.js?v=8"></script>
+<script src="js/details.js?v=8"></script>
+<script src="js/unlock.js?v=8"></script>
+</body>
+</html>
